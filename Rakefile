@@ -9,6 +9,7 @@ PANDOC_FREEZE = File.join PANDOC_DIR, 'cabal.project.freeze'
 
 # packages that GHC ships, must never be pinned in the freeze file
 # https://github.com/haskell/cabal/blob/cabal-install-v3.18.2.0/cabal-install/src/Distribution/Client/Dependency.hs#L493-L503
+# also include other packages tied to GHC version
 NON_REINSTALLABLE_PACKAGES = %w[
 	base
 	ghc
@@ -18,6 +19,14 @@ NON_REINSTALLABLE_PACKAGES = %w[
 	integer-gmp
 	integer-simple
 	template-haskell
+
+	rts
+	ghc-boot-th
+	ghc-boot
+	ghc-heap
+	ghci
+	ghc-compact
+	libiserv
 ].freeze
 
 PANDOC_SOURCES = FileList[

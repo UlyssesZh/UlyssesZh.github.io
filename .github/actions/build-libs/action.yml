@@ -27,7 +27,7 @@ runs:
       uses: haskell-actions/setup@v2
       id: setup-ghc
       with:
-        ghc-version: '9.10'
+        ghc-version: '9.12'
 
     - name: Cabal cache
       uses: actions/cache@v6
