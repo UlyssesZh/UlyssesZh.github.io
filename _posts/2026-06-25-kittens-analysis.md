@@ -176,9 +176,9 @@ of an extremely rich story.
 
 Now it is time to look back on the visual interface of the game.
 
-![Screenshot of the interface as the player opens the game for the first time.]({{page.figure}}/screenshot-1.svg){.dark-adaptive style="width: 100%;"}
+![Screenshot of the interface as the player opens the game for the first time.]({{page.figure}}screenshot-1.svg){.dark-adaptive style="width: 100%;"}
 
-![Screenshot of the interface as the player progresses to the mid-game.]({{page.figure}}/screenshot-2.svg){.dark-adaptive style="width: 100%;"}
+![Screenshot of the interface as the player progresses to the mid-game.]({{page.figure}}screenshot-2.svg){.dark-adaptive style="width: 100%;"}
 
 <p class="no-indent">
 As can be seen, this is an extremely plain game interface,

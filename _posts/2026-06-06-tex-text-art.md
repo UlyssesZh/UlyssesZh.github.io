@@ -80,4 +80,4 @@ Otherwise, you may encounter the error
 
 End result:
 
-![Rendered result of the sample LaTeX code.]({{page.figure}}/sample.svg){.dark-adaptive style="width: 100%;"}
+![Rendered result of the sample LaTeX code.]({{page.figure}}sample.svg){.dark-adaptive style="width: 100%;"}

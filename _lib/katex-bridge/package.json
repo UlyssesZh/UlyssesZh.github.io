@@ -9,9 +9,12 @@
 	"dependencies": {
 		"@msgpack/msgpack": "^3.0.0",
 		"fastestsmallesttextencoderdecoder": "^1.0.22",
-		"katex": "^0.18.2"
+		"katex": "^0.19.1"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.1"
+	},
+	"allowScripts": {
+		"esbuild": true
 	}
 }

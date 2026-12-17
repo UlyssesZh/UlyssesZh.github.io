@@ -8,5 +8,6 @@
 	];
 	buildInputs = [
 		zlib
+		libffi
 	];
 }

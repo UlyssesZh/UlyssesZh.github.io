@@ -115,6 +115,9 @@ my_markdown:
       '\Bopc': '\Bfc{\opn{#1}}{#2}'
       '\set': '\left\{#1\;\middle|\;#2\right\}'
       '\abar': '\left.#1\right|_{#2}'
+      '\bbinom': '\genfrac{[}{]}{0pt}{}{#1}{#2}'
+      '\Bbinom': '\genfrac{\{}{\}}{0pt}{}{#1}{#2}'
+      '\abinom': '\genfrac{\langle}{\rangle}{0pt}{}{#1}{#2}'
 
       '\p': '\left(#1\right)'
       '\b': '\left[#1\right]'

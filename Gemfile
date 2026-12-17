@@ -22,3 +22,6 @@ gem 'mdl'
 gem 'mini_racer'
 gem 'msgpack'
 gem 'fiddle'
+
+# https://github.com/Shopify/liquid/pull/1832/changes#diff-30e7bb6392c781b98c058c04589e1428780d06cd10f4d129c299defd217a803dR32
+gem 'bigdecimal', install_if: RUBY_VERSION >= '3.4.0'
